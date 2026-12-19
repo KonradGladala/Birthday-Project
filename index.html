@@ -2,13 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bunny RPG</title>
-  <script type="module" crossorigin src="/assets/index-m7vCaONY.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-poGCEPCe.css">
+  <!-- (on a phone: no zoom, and the page reaches under the notch and the home bar; game/Input/TouchControls.js keeps the
+       picture and its buttons clear of them. A computer's browser ignores this line) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Bunny RPG</title>
+  <!-- (added to a phone's home screen, the game opens on the whole screen, sideways, with no browser bars: an iPhone reads the
+       apple- lines, Android the manifest) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Where Siva Sleeps" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/assets/ui/logo.png" />
+  <script type="module" crossorigin src="/assets/main-CAaz63Cy.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/StairRoom-wo5xUHKv.js">
+  <link rel="stylesheet" crossorigin href="/assets/main-h38U6spA.css">
 </head>
 <body>
   <div id="game-container"></div>
-  <div id="overlay"></div>
 </body>
 </html>
